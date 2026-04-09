@@ -329,12 +329,12 @@ list = [
 img`
     . . . . . . . . . . . . . 
     . . 3 3 3 3 3 3 3 . . . . 
-    . . f 3 3 3 3 3 3 f . . . 
-    . f 3 3 3 3 3 3 3 3 f . . 
-    c f f 3 3 3 3 3 3 f f f f 
-    c f 3 3 3 3 3 3 3 f f f f 
-    c c 3 3 3 3 3 3 3 c c c . 
-    f c 3 3 3 3 3 3 f f f f . 
+    . . f 3 2 3 3 2 3 f . . . 
+    . f 3 3 2 2 2 2 3 3 f . . 
+    c f f 3 3 2 2 3 3 f f f f 
+    c f 3 3 3 2 2 3 3 f f f f 
+    c c 3 3 2 3 2 2 3 c c c . 
+    f c 3 2 3 3 3 3 f f f f . 
     f 3 3 3 3 3 e f b f f f . 
     f f 4 1 f 4 4 f 1 4 f f . 
     e f e e 4 4 4 4 4 e f . . 
